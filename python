@@ -1,1 +1,27 @@
 ﻿# fundamentals
+#variable-stores the data/values
+a=20
+print(a)
+print(type(a))
+#multiple assignment-assigning multiples variables to multiple values
+a=b=c="hello"
+print(a,b,c)
+#end same values display
+a=b=c="hello"
+print(a,end=",")
+print(b,end=",")
+print(c)
+#separate assignig values separate display
+a=b=c="hello"
+print(a,b,c,sep="@")
+#multiple variables multiple values in single line 
+name,age,gender="john",21,"male"
+print(name,age,gender)
+#keywords
+import keyword
+print(keyword.kwlist)
+#None 
+a=None
+print(a)
+
+
